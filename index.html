@@ -2,56 +2,74 @@
 <html lang="ru"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>МАРШРУТ АВТО - автомобили из Японии, Кореи и Китая | Демо</title><meta name="description" content="Демонстрационный сайт компании по подбору и привозу автомобилей из Японии, Южной Кореи и Китая. Каталог, подбор и пример расчёта стоимости.">
-<meta property="og:title" content="МАРШРУТ АВТО - автомобили из Японии, Кореи и Китая | Демо"><meta property="og:description" content="Демонстрационный сайт компании по подбору и привозу автомобилей из Японии, Южной Кореи и Китая. Каталог, подбор и пример расчёта стоимости.">
-<meta property="og:type" content="website"><meta property="og:image" content="assets/images/editorial.jpg">
+<title>МАРШРУТ АВТО - автомобили из Японии, Кореи и Китая | Демо</title><meta name="description" content="Подбор автомобилей из Японии, Кореи и Китая. Проверка перед покупкой, расчёт расходов и доставка.">
+<meta property="og:title" content="МАРШРУТ АВТО - автомобили из Японии, Кореи и Китая | Демо"><meta property="og:description" content="Подбор автомобилей из Японии, Кореи и Китая. Проверка перед покупкой, расчёт расходов и доставка.">
+<meta property="og:type" content="website"><meta property="og:image" content="https://aver-ceo.github.io/marshrut-avto-site/assets/images/dossier-og.webp">
+<meta property="og:url" content="https://aver-ceo.github.io/marshrut-avto-site/">
+<link rel="preload" href="assets/fonts/IBMPlexSansCondensed-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="favicon.svg"><link rel="stylesheet" href="assets/css/styles.css">
 <script defer src="assets/js/data.js"></script><script defer src="assets/js/app.js"></script>
 </head>
 <body id="top">
-<header><div class="wrap"><a class="brand" href="#top"><img src="favicon.svg" alt="" width="44" height="36"><span data-brand>МАРШРУТ АВТО</span></a>
-<nav aria-label="Основная навигация"><a href="#catalog">Автомобили</a><a href="#selection">Подбор</a><a href="#cost">Стоимость</a><a href="#process">Как работаем</a><a href="#faq">Вопросы</a></nav>
-<a class="btn" href="#selection">Подобрать автомобиль</a><button id="burger" aria-label="Открыть меню" aria-controls="menu" aria-expanded="false"></button></div></header>
+<header><div class="wrap"><a href="#top" class="brand" aria-label="Маршрут Авто, наверх"><img src="favicon.svg" alt="" width="43" height="32"><span data-brand>МАРШРУТ АВТО</span></a>
+<nav aria-label="Разделы сайта"><a href="#selection">Подбор</a><a href="#catalog">Каталог</a><a href="#inspection">Проверка</a><a href="#cost">Стоимость</a><a href="#process">Этапы</a><a href="#faq">Вопросы</a></nav>
+<span class="demo">Демонстрационный проект aver.</span><button id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu"></button></div></header>
 <dialog id="menu" aria-label="Меню"><button class="close" aria-label="Закрыть меню">×</button></dialog>
 <main>
-<noscript>Для подбора, расчёта и просмотра карточек включите JavaScript в браузере.</noscript>
-<div class="hero dark"><div class="wrap">
-<div class="lead"><span class="demo">Демонстрационный сайт</span>
-<h1><span>Автомобили из Японии, Кореи и Китая</span> <em>Под ваш бюджет</em></h1>
-<p>Подбор, проверка перед покупкой, оформление и доставка. Показываем основные расходы и этапы сделки.</p><div class="actions"><a class="btn" href="#selection">Подобрать автомобиль</a><a href="#catalog">Посмотреть автомобили</a></div></div>
-<div class="scene"><img fetchpriority="high" src="assets/images/sportage.webp" srcset="assets/images/sportage-sm.webp 840w, assets/images/sportage.webp 1920w" sizes="(min-width:760px) 59vw,100vw" alt="Графитовый Kia Sportage в свете архитектурной подсветки" width="1920" height="1280"><div class="switch" role="group" aria-label="Фото по странам"></div></div>
-</div></div>
-<section id="selection" class="pick"><div class="wrap"><div class="intro"><h2>Какой автомобиль вам нужен?</h2><p></p></div><form id="picker">
+<div class="hero dark">
+<picture><source media="(max-width:759px)" srcset="assets/images/sonata-mobile.webp"><img src="assets/images/sonata.webp" alt="Красная Hyundai Sonata у ангара" width="2180" height="1476" fetchpriority="high"></picture>
+<div class="wrap">
+<div class="headline">
+<h1><span>Автомобиль из Азии.</span> <span>Без слепой покупки.</span></h1>
+<div class="lead"><p>Подбор автомобилей из Японии, Кореи и Китая. Проверка перед покупкой, расчёт расходов и доставка.</p><a class="btn" href="#selection">Выбрать автомобиль</a><a href="#process" class="link">Как проходит покупка</a></div>
+</div>
+<div class="strip"><span id="caption" aria-live="polite">Hyundai Sonata</span><div class="switch" role="group" aria-label="Автомобили на обложке"></div></div>
+</div>
+</div>
+<noscript>Для подбора, досье и расчёта расходов включите JavaScript в браузере.</noscript>
+<section id="selection" class="wrap">
+<div class="intro"><h2>Начнём с бюджета.</h2><p>Укажите страну, бюджет и тип кузова. Покажем подходящие модели из демонстрационного каталога.</p></div>
+<form id="picker">
 <label>Страна<select id="country"></select></label>
 <label>Бюджет<select id="budget"></select></label>
-<label>Тип автомобиля<select id="bodyType"></select></label>
+<label>Тип кузова<select id="bodyType"></select></label>
 <label>Город доставки<select id="city"></select></label>
-<button class="btn">Показать варианты</button><button type="reset">Сбросить</button></form>
-<div class="results" tabindex="-1"><p role="status"></p><div class="cards"></div></div></div></section>
-
-<section id="catalog" ><div class="wrap"><div class="intro"><h2>Автомобили для разных задач</h2><p></p></div><div class="filters" role="group" aria-label="Страна автомобиля"></div><p class="notice"></p><div class="cards"></div></div></section>
-
-<section id="directions" ><div class="wrap"><h2>Три направления. Один понятный процесс</h2><div class="markets"></div></div></section>
-
-<section id="trust" class="dark"><div class="wrap"><div class="intro"><h2>Перед покупкой важно знать все условия</h2><p></p></div><div class="rows"></div><aside><h3>Что уточнить до внесения денег</h3><ul></ul></aside></div></section>
-
-<section id="cost" class="split"><div class="wrap"><div><div class="intro"><h2>Из чего складывается цена автомобиля</h2><p></p></div><div class="total">Итого по смете<output aria-live="polite"></output><div class="meter"></div><div class="legend"></div></div></div>
-<div><div id="expenses"></div><p role="alert"></p><button id="restore">Восстановить пример</button></div><p class="notice"></p></div></section>
-
-<section id="inspection" class="split"><div class="wrap"><div class="picture"></div><div><div class="intro"><h2>Что проверяют до покупки</h2><p></p></div><div class="rows"></div></div></div></section>
-
-<section id="process" class="split"><div class="wrap"><h2>От выбора до получения автомобиля</h2><div class="rows"></div></div></section>
-
-<section id="faq" class="split"><div class="wrap"><h2>Частые вопросы</h2><div class="questions"></div></div></section>
-
-<section id="final" class="dark split"><div class="wrap"><div><div class="intro"><h2>Ваш следующий автомобиль начинается с выбора</h2><p></p></div><a class="btn" href="#selection">Подобрать автомобиль</a></div><div class="picture"></div></div></section>
+<button type="submit" class="btn">Показать автомобили</button><button type="reset" class="link">Сбросить</button>
+</form>
+<p id="pickerState" role="status"></p>
+</section>
+<section id="catalog" class="wrap" tabindex="-1">
+<div class="intro"><h2>Модели, которые стоит рассмотреть.</h2><div class="filters" role="group" aria-label="Страна покупки"></div></div>
+<p class="notice"></p>
+<div class="summary" role="status"></div>
+<div class="cars" id="cars"></div>
+<button class="more" aria-controls="cars" hidden>Показать ещё</button>
+</section>
+<section id="inspection" class="dark">
+<div class="wrap"><h2>Что проверять до перевода денег.</h2><div class="inspection"><figure></figure><div><div class="rows"></div><p class="caution"></p></div></div></div>
+</section>
+<section id="cost" class="wrap">
+<div><h2>Куда уходят деньги.</h2><p>Измените суммы в рублях. Итог и доли расходов пересчитаются сразу.</p></div>
+<div class="expenses"><div id="expenses"></div><p role="alert" id="invalid"></p><button id="restore" class="link">Восстановить пример</button></div>
+<div class="total dark"><span>Итого по смете</span><output aria-live="polite"></output><div class="legend"></div></div>
+<p class="notice"></p>
+</section>
+<section id="process" class="wrap"><div><h2>От поиска до получения.</h2><p></p><figure></figure></div><ol></ol></section>
+<section id="faq" class="wrap"><h2>Что выяснить до покупки.</h2><div class="questions"></div></section>
+<section id="final" class="dark"><figure></figure><div class="wrap"><h2>Хороший выбор начинается с проверки.</h2><p></p><a class="btn" href="#selection">Выбрать автомобиль</a></div></section>
 </main>
-<footer class="dark"><div class="wrap"><a class="brand" href="#top"><img src="favicon.svg" alt="" width="44" height="36"><span data-brand>МАРШРУТ АВТО</span></a><p></p><details><summary>Реквизиты для заполнения</summary></details><details class="credits"><summary>Авторы фотографий</summary>
+<footer class="dark"><div class="wrap"><a href="#top" class="brand" aria-label="Маршрут Авто, наверх"><img src="favicon.svg" alt="" width="43" height="32"><span data-brand>МАРШРУТ АВТО</span></a><p class="disclaimer"></p>
+<div class="legalLinks"><a href="privacy/index.html">Политика обработки данных</a><a href="consent/index.html">Согласие на обработку данных</a><a href="#top">Наверх</a></div>
+<details><summary>Реквизиты для заполнения</summary></details><details class="credits"><summary>Авторы фотографий</summary>
 <p>Снимки из Викисклада в каталоге и подборе</p>
 <p><a href="https://commons.wikimedia.org/wiki/File:Moscow,_Honda_Vezel_silver,_Aug_2026_01.jpg" rel="noreferrer">Honda Vezel</a> - Retired electrician<br>
 <a href="https://commons.wikimedia.org/wiki/File:Geely_Monjaro.jpg" rel="noreferrer">Geely Monjaro</a> - Milhouse35<br>
 <a href="https://commons.wikimedia.org/wiki/File:Changan_UNI-K_001.jpg" rel="noreferrer">Changan UNI-K</a> - Jengtingchen</p>
-<p>Снимки кадрированы, скорректирована насыщенность, номера скрыты. Оригиналы и обработанные версии этих трёх фотографий доступны по лицензии <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noreferrer">CC BY-SA 4.0</a>.</p></details><div class="links"><a href="#directions">Направления</a><a href="privacy/index.html">Политика обработки персональных данных</a><a href="consent/index.html">Согласие на обработку данных</a><span>Дизайн и разработка aver.</span></div></div></footer>
-<div class="dock"><a class="btn" href="#selection">Подобрать автомобиль</a></div>
-<dialog id="car" aria-labelledby="model"><button class="close" aria-label="Закрыть">×</button><div id="detail"></div><a href="#selection" class="btn">Подобрать похожий</a></dialog>
+<p>Снимки кадрированы, скорректирована насыщенность, номера скрыты. Оригиналы и обработанные версии этих трёх фотографий доступны по лицензии <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noreferrer">CC BY-SA 4.0</a>.</p></details>
+</div></footer>
+<div class="dock"><a class="btn" href="#selection">Выбрать автомобиль</a></div>
+<dialog id="car" aria-labelledby="model">
+<div class="fileHead"><div class="wrap"><button class="link" id="return">Вернуться в каталог</button><span class="demo"></span><button aria-label="Закрыть досье" class="close">×</button></div></div>
+<div id="detail" class="wrap"></div>
+</dialog>
 </body></html>
